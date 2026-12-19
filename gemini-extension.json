@@ -1,6 +1,6 @@
 {
   "name": "genmagic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate AI video (Veo 3.1, Seedance 2.6/2.5, Wan 3.0, HappyWan), images (Nano Banana 3, FLUX 3.1, GPT Image 2.6), Recraft cutouts/SVG, voiceovers, and Google Lyria 4 music from Gemini CLI on one pay-as-you-go API key.",
   "contextFileName": "GEMINI.md",
   "settings": [

@@ -12,7 +12,7 @@ You have access to the `genmagic` remote MCP server (`https://genmagic.co/api/mc
 - **Fast UGC & spoken 9:16 video ads:** `google/veo-3.1-lite`
 - **Cinema-grade video with synchronized audio:** `google/veo-3.1`
 - **Multi-shot commercials & consistent-character series:** `bytedance/seedance-2.6`, `bytedance/seedance-2.5`, `alibaba/wan-3.0`, or `alibaba/happywan` (up to 45s stylized takes)
-- **Full songs & 30-second commercial music cues:** `google/lyria-4` or `google/lyria-3-pro`
+- **Full songs & 30-second commercial music cues:** `google/lyria-4` or `google/lyria-3-pro-preview`
 
 ## Operating Rules
 
