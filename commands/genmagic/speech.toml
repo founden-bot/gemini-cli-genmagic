@@ -1,0 +1,6 @@
+description = "Generate natural AI voiceover / text-to-speech via GenMagic"
+prompt = """
+Use the GenMagic MCP speech generation tool to synthesize voiceover audio for: {{args}}
+
+Return the hosted audio URL, voice/model used, and exact cost.
+"""

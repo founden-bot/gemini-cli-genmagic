@@ -1,0 +1,6 @@
+description = "Generate a full song or 30-second commercial music cue with Google Lyria 4 via GenMagic"
+prompt = """
+Use the GenMagic MCP music generation tool (google/lyria-4 by default, or google/lyria-3-clip for a 30s cue) to create audio for: {{args}}
+
+Return the hosted audio URL, model used, and exact cost.
+"""

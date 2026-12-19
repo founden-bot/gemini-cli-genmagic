@@ -1,0 +1,12 @@
+description = "Generate an AI image or edit an existing photo via GenMagic (Nano Banana 3, FLUX 3.1, GPT Image 2.6, Seedream 5.5)"
+prompt = """
+Use the GenMagic MCP image generation tool to fulfill this request: {{args}}
+
+If the user did not specify a model, choose the best fit:
+- google/gemini-nano-banana-2.1 for photorealistic product photos and image editing
+- openai/gpt-image-2.6-sunburst when exact readable text is needed
+- black-forest-labs/flux-3-1-image for fast high-volume concepts
+- recraft/recraft-v4.1-vector when the user asks for an editable SVG
+
+Return the generated image URL, model used, and exact cost.
+"""

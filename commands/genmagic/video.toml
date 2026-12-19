@@ -1,0 +1,13 @@
+description = "Generate an AI video clip with sound via GenMagic (Veo 3.1, Seedance 2.6/2.5, Wan 3.0, HappyWan)"
+prompt = """
+Use the GenMagic MCP video generation tools to create a video for: {{args}}
+
+Choose the best model if none was specified:
+- google/veo-3.1-lite for fast spoken 9:16 UGC or ad clips
+- google/veo-3.1 for hero 1080p commercials with sound
+- bytedance/seedance-2.6 or bytedance/seedance-2.5 for multi-shot sequences
+- alibaba/wan-3.0 for long shots and reference-image continuity
+- alibaba/happywan for stylized or anime clips up to 45 seconds
+
+Start the job, poll until completed, and return the final video URL, model ID, duration, and exact cost.
+"""

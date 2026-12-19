@@ -1,0 +1,6 @@
+description = "Remove the background from an image URL with Recraft Remove Background via GenMagic"
+prompt = """
+Use the GenMagic MCP background removal tool (recraft/remove-background) on the image URL provided in: {{args}}
+
+Return the transparent WebP cutout URL and exact cost.
+"""
