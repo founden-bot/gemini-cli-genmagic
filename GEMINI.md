@@ -20,3 +20,4 @@ You have access to the `genmagic` remote MCP server (`https://genmagic.co/api/mc
 2. When generating video, remember video jobs are asynchronous: start the job, report the job ID and model, and poll until completion.
 3. Report the returned media URL and exact cost in USD/cents from the tool output. Failed generations are never charged.
 4. For character or product consistency across multiple clips, generate or reuse a clean reference still first and pass it as a reference image to video generation.
+5. For multi-clip or multi-image jobs (catalog reels, ad variants, storyboards), call `create_batch` with `estimate_only: true` and `max_total_cents` first to confirm total price, then submit the batch (up to 12 items pay-as-you-go, up to 100 on any monthly plan) and check results via `get_batch`.

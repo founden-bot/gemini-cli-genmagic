@@ -21,6 +21,7 @@ Get a free API key with **$0.50 starter credit** (no card required) at [genmagic
 - `/genmagic:cutout <image-url>` : Remove background into a transparent cutout (Recraft Remove Background)
 - `/genmagic:music <prompt>` : Generate full songs or 30-second commercial cues (Google Lyria 4 / Lyria 3)
 - `/genmagic:speech <script>` : Generate natural voiceovers
+- **Batch Video & Image Pipelines (`create_batch` / `get_batch`):** Ask Gemini CLI to price and generate up to 12 clips or images in one batch on pay-as-you-go (up to 100 on any monthly plan) with `estimate_only: true` and `max_total_cents` spend guards. Full reference: [genmagic.co/batch-video-api](https://genmagic.co/batch-video-api?utm_source=gemini-cli&utm_medium=extension).
 
 You can also ask Gemini CLI in plain English (for example: *"Generate a 6-second 9:16 Veo 3.1 Lite video ad of an iced matcha poured in morning sunlight"*), and it will call the connected `genmagic` remote MCP server (`https://genmagic.co/api/mcp`) automatically.
 
