@@ -52,3 +52,12 @@ MIT
 - **Zapier Public App v1.0.6 (1-step `Generate Video` callback + `Start Batch` / `Find Batch`):** [Zapier Recipes](https://github.com/founden-bot/genmagic-make-video-blueprints/blob/main/zapier/README.md) | [genmagic.co/zapier](https://genmagic.co/zapier?utm_source=github&utm_medium=repo&utm_campaign=cross-eco)
 - **n8n Verified Node v0.2.0 (native Batch resource):** [genmagic-n8n-video-workflows](https://github.com/founden-bot/genmagic-n8n-video-workflows) | [genmagic.co/n8n](https://genmagic.co/n8n?utm_source=github&utm_medium=repo&utm_campaign=cross-eco)
 - **100-Item Batches & Annual Plans:** Pay-as-you-go supports 1-12 items per batch (credit never expires); Pro ($18/mo), Studio ($49/mo), and Team & Agency ($149/mo) monthly & annual plans unlock up to 100 items per batch with +11% to +20% bonus credit ([genmagic.co/pricing](https://genmagic.co/pricing?utm_source=github&utm_medium=repo&utm_campaign=cross-eco)).
+
+## Live Multi-Modal API Pricing & Machine-Readable Briefs (Video, Image, Voice & Music)
+
+- **Video API pricing (per second):** https://genmagic.co/video-api-pricing
+- **Image & SVG API pricing (per image):** https://genmagic.co/image-api-pricing
+- **Voice / TTS API pricing (per minute & per 1k chars):** https://genmagic.co/voice-api-pricing
+- **Perplexity Remote MCP & API guide:** https://genmagic.co/perplexity
+- **Upfront dry-run cost quotes ($0):** `POST https://genmagic.co/api/v1/estimate`
+- **Live 3-modality CC BY 4.0 briefs:** https://genmagic.co/media-api-brief.json | https://genmagic.co/media-api-brief.md
