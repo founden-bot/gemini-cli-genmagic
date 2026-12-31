@@ -51,3 +51,10 @@ See live model prices at [genmagic.co/video-api-pricing](https://genmagic.co/vid
 ## License
 
 MIT
+
+## Q1 2027 Pricing, Migration & Companion Hubs
+
+- [Q1 2027 AI Video & Image API Budget & Migration Guide](https://genmagic.co/blog/q1-2027-ai-video-image-api-budget-migration-guide) (live unit rates, `POST /api/v1/estimate` $0 pre-flight quoting, $5-$1,000 packs valid 12 months)
+- [Drop-In API Migration Hub (fal.ai, Replicate, Runway, OpenAI, xAI)](https://genmagic.co/migrate) & [MIT Migration Kit](https://github.com/founden-bot/genmagic-api-migration-kit)
+- [Grok, Claude, Perplexity & Cursor Remote MCP](https://genmagic.co/grok) (`https://genmagic.co/api/mcp/connect`)
+- [Live Video API Pricing](https://genmagic.co/video-api-pricing) | [Compact CC BY 4.0 Pricing JSON (<10 KB)](https://genmagic.co/media-api-brief.json)
